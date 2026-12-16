@@ -16,4 +16,5 @@ I'm always happy to discuss math in 中文, English, or français! In particular
 
 <strong style="opacity: 0.6;">Human statement</strong>
 
-I'd be particularly happy to share the motivations and stories behind every detail of my work and to discuss the relevant literature, as well as life’s little joys beyond mathematics.
+I'd be particularly happy to share the motivations and stories behind every detail of my work and to discuss the relevant literature. 
+Beyond mathematics, I feel just as happy to share life’s little joys. 
